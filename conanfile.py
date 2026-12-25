@@ -246,6 +246,7 @@ class BasiliskConan(ConanFile):
                 self.options['opencv'].with_wayland = False  # desktop display protocol
 
         # Other dependency options
+        self.options['cspice'].utilities = False  # Basilisk only links the CSPICE library.
         if self.options.get_safe("vizInterface") or self.options.get_safe("opNav"):
             self.options['zeromq'].encryption = False # Basilisk does not use data streaming encryption.
 

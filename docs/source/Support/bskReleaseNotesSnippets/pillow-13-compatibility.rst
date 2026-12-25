@@ -1,0 +1,2 @@
+- Allowed Pillow 13.0.0, backporting the upstream dependency limit so source installations can select its security fixes.
+- Disabled unused CSPICE command-line utilities during the native build; Basilisk continues to build and link the CSPICE library.

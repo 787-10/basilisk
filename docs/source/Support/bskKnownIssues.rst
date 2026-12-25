@@ -10,6 +10,8 @@ Basilisk Known Issues
 
 Version |release|
 -----------------
+- The Pillow dependency ceiling now permits 13.0.0, allowing supported Python versions to install its security fixes.
+- Unused CSPICE command-line utilities are no longer built, avoiding compiler errors in their support code while retaining the library used by Basilisk.
 - BSK-2026-001, BSK-2026-002, BSK-2026-003, and related fixed-buffer string handling and format-string
   logging issues are fixed in the current version.
 - Additional build-helper command execution, temporary file cleanup, remote example download, and image buffer
